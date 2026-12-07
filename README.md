@@ -283,15 +283,19 @@ class NagaSivaPoluri:
 
 ---
 
-## 🌟 Spotlight Cards (live stars & forks)
+## 🌟 Spotlight Projects (live)
 
 <div align="center">
-<a href="https://github.com/npoluri1/AgenticFilmPipeline"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=npoluri1&repo=AgenticFilmPipeline&theme=radical&hide_border=true&bg_color=0D1117"/></a>
-<a href="https://github.com/npoluri1/enterprise-pdf-qa"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=npoluri1&repo=enterprise-pdf-qa&theme=tokyonight&hide_border=true&bg_color=0D1117"/></a>
-<a href="https://github.com/npoluri1/UniversalAI_Layer"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=npoluri1&repo=UniversalAI_Layer&theme=synthwave&hide_border=true&bg_color=0D1117"/></a>
-<a href="https://github.com/npoluri1/ask-ira"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=npoluri1&repo=ask-ira&theme=radical&hide_border=true&bg_color=0D1117"/></a>
-<a href="https://github.com/npoluri1/prism-meeting-intelligence"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=npoluri1&repo=prism-meeting-intelligence&theme=tokyonight&hide_border=true&bg_color=0D1117"/></a>
-<a href="https://github.com/npoluri1/EnterpriseMind"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=npoluri1&repo=EnterpriseMind&theme=synthwave&hide_border=true&bg_color=0D1117"/></a>
+
+| Project | Stars | Forks | Last update | Top language |
+|:--|:--:|:--:|:--:|:--:|
+| 🎬 **[AgenticFilmPipeline](https://github.com/npoluri1/AgenticFilmPipeline)** | <img src="https://img.shields.io/github/stars/npoluri1/AgenticFilmPipeline?style=for-the-badge&logo=github&color=FFD200&label=Stars"/> | <img src="https://img.shields.io/github/forks/npoluri1/AgenticFilmPipeline?style=for-the-badge&logo=github&color=E100FF&label=Forks"/> | <img src="https://img.shields.io/github/last-commit/npoluri1/AgenticFilmPipeline?style=for-the-badge&color=00A67E&label=Updated"/> | <img src="https://img.shields.io/github/languages/top/npoluri1/AgenticFilmPipeline?style=for-the-badge&color=3776AB"/> |
+| 🌍 **[UniversalAI_Layer](https://github.com/npoluri1/UniversalAI_Layer)** | <img src="https://img.shields.io/github/stars/npoluri1/UniversalAI_Layer?style=for-the-badge&logo=github&color=FFD200&label=Stars"/> | <img src="https://img.shields.io/github/forks/npoluri1/UniversalAI_Layer?style=for-the-badge&logo=github&color=7F00FF&label=Forks"/> | <img src="https://img.shields.io/github/last-commit/npoluri1/UniversalAI_Layer?style=for-the-badge&color=00A67E&label=Updated"/> | <img src="https://img.shields.io/github/languages/top/npoluri1/UniversalAI_Layer?style=for-the-badge&color=3776AB"/> |
+| 📈 **[ask-ira](https://github.com/npoluri1/ask-ira)** | <img src="https://img.shields.io/github/stars/npoluri1/ask-ira?style=for-the-badge&logo=github&color=FFD200&label=Stars"/> | <img src="https://img.shields.io/github/forks/npoluri1/ask-ira?style=for-the-badge&logo=github&color=00C9A7&label=Forks"/> | <img src="https://img.shields.io/github/last-commit/npoluri1/ask-ira?style=for-the-badge&color=00A67E&label=Updated"/> | <img src="https://img.shields.io/github/languages/top/npoluri1/ask-ira?style=for-the-badge&color=3776AB"/> |
+| ⚡ **[Momentum.AI](https://github.com/npoluri1/Momentum.AI)** | <img src="https://img.shields.io/github/stars/npoluri1/Momentum.AI?style=for-the-badge&logo=github&color=FFD200&label=Stars"/> | <img src="https://img.shields.io/github/forks/npoluri1/Momentum.AI?style=for-the-badge&logo=github&color=FF6A00&label=Forks"/> | <img src="https://img.shields.io/github/last-commit/npoluri1/Momentum.AI?style=for-the-badge&color=00A67E&label=Updated"/> | <img src="https://img.shields.io/github/languages/top/npoluri1/Momentum.AI?style=for-the-badge&color=3776AB"/> |
+| 📄 **[enterprise-pdf-qa](https://github.com/npoluri1/enterprise-pdf-qa)** | <img src="https://img.shields.io/github/stars/npoluri1/enterprise-pdf-qa?style=for-the-badge&logo=github&color=FFD200&label=Stars"/> | <img src="https://img.shields.io/github/forks/npoluri1/enterprise-pdf-qa?style=for-the-badge&logo=github&color=3178C6&label=Forks"/> | <img src="https://img.shields.io/github/last-commit/npoluri1/enterprise-pdf-qa?style=for-the-badge&color=00A67E&label=Updated"/> | <img src="https://img.shields.io/github/languages/top/npoluri1/enterprise-pdf-qa?style=for-the-badge&color=3776AB"/> |
+| 🎙️ **[prism-meeting-intelligence](https://github.com/npoluri1/prism-meeting-intelligence)** | <img src="https://img.shields.io/github/stars/npoluri1/prism-meeting-intelligence?style=for-the-badge&logo=github&color=FFD200&label=Stars"/> | <img src="https://img.shields.io/github/forks/npoluri1/prism-meeting-intelligence?style=for-the-badge&logo=github&color=8E54E9&label=Forks"/> | <img src="https://img.shields.io/github/last-commit/npoluri1/prism-meeting-intelligence?style=for-the-badge&color=00A67E&label=Updated"/> | <img src="https://img.shields.io/github/languages/top/npoluri1/prism-meeting-intelligence?style=for-the-badge&color=3776AB"/> |
+
 </div>
 
 ---
@@ -300,12 +304,17 @@ class NagaSivaPoluri:
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=npoluri1&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&count_private=true&include_all_commits=true"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=npoluri1&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&langs_count=8"/>
+<img src="https://raw.githubusercontent.com/npoluri1/npoluri1/main/profile-summary-card-output/radical/0-profile-details.svg" width="100%"/>
+
+<img src="https://raw.githubusercontent.com/npoluri1/npoluri1/main/profile-summary-card-output/radical/3-stats.svg" height="170"/>
+<img src="https://raw.githubusercontent.com/npoluri1/npoluri1/main/profile-summary-card-output/radical/2-most-commit-language.svg" height="170"/>
+
+<img src="https://raw.githubusercontent.com/npoluri1/npoluri1/main/profile-summary-card-output/radical/1-repos-per-language.svg" height="170"/>
+<img src="https://raw.githubusercontent.com/npoluri1/npoluri1/main/profile-summary-card-output/radical/4-productive-time.svg" height="170"/>
 
 <img src="https://streak-stats.demolab.com?user=npoluri1&theme=radical&hide_border=true&background=0D1117&ring=E100FF&fire=FF6A00&currStreakLabel=FFD200" alt="streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=npoluri1&bg_color=0D1117&color=E100FF&line=FF6A00&point=FFD200&area=true&hide_border=true" alt="activity graph"/>
+<sub>Stats cards refresh automatically twice a day via GitHub Actions</sub>
 
 </div>
 
