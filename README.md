@@ -226,6 +226,18 @@ class NagaSivaPoluri:
 
 ---
 
+## 📦 All Projects
+
+<!-- PROJECTS:START -->
+<div align="center">
+
+<a href="https://github.com/npoluri1/npoluri1/blob/main/PROJECTS.md"><img src="https://img.shields.io/badge/📦_Browse_all_projects-Full_catalogue-7F00FF?style=for-the-badge"/></a>
+
+</div>
+<!-- PROJECTS:END -->
+
+---
+
 ## 🚀 Featured Projects
 
 > ⭐ **If a project helps you or inspires you, please give it a star. It really helps!**
