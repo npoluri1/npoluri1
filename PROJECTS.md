@@ -10,51 +10,52 @@
 
 ## 🧭 Jump to
 
-- [🤖 Agentic AI & Multi-Agent Systems (5)](#-agentic-ai--multi-agent-systems)
-- [🧠 RAG, Knowledge & Enterprise AI (2)](#-rag-knowledge--enterprise-ai)
-- [✨ LLM Apps & Generative AI (5)](#-llm-apps--generative-ai)
+- [🤖 Agentic AI & Multi-Agent Systems (3)](#-agentic-ai--multi-agent-systems)
+- [🧠 RAG, Knowledge & Enterprise AI (3)](#-rag-knowledge--enterprise-ai)
+- [✨ LLM Apps & Generative AI (7)](#-llm-apps--generative-ai)
 - [📊 Data, ML & MLOps (1)](#-data-ml--mlops)
-- [🌐 Full-Stack & Web Apps (3)](#-full-stack--web-apps)
-- [☕ Backend, Java & Microservices (4)](#-backend-java--microservices)
+- [🌐 Full-Stack & Web Apps (6)](#-full-stack--web-apps)
+- [☕ Backend, Java & Microservices (5)](#-backend-java--microservices)
 - [📚 Learning, Lists & Experiments (2)](#-learning-lists--experiments)
-- [🧩 Other Projects (6)](#-other-projects)
+- [🧩 Other Projects (1)](#-other-projects)
 - [🍴 Forked & Studied (16)](#-forked--studied)
 
-**Languages:** ![](https://img.shields.io/badge/-Python_9-3776AB) ![](https://img.shields.io/badge/-TypeScript_3-3178C6) ![](https://img.shields.io/badge/-HTML_3-E34F26) ![](https://img.shields.io/badge/-Java_3-ED8B00) ![](https://img.shields.io/badge/-Jupyter_Notebook_2-F37626) ![](https://img.shields.io/badge/-Astro_1-6E7681) ![](https://img.shields.io/badge/-Go_1-00ADD8)
+**Languages:** ![](https://img.shields.io/badge/-Python_9-3776AB) ![](https://img.shields.io/badge/-TypeScript_3-3178C6) ![](https://img.shields.io/badge/-Java_3-ED8B00) ![](https://img.shields.io/badge/-HTML_3-E34F26) ![](https://img.shields.io/badge/-Jupyter_Notebook_2-F37626) ![](https://img.shields.io/badge/-Go_1-00ADD8) ![](https://img.shields.io/badge/-Astro_1-6E7681)
 
 
 ## 🤖 Agentic AI & Multi-Agent Systems
 
-![](https://img.shields.io/badge/-5_projects-7F00FF)
+![](https://img.shields.io/badge/-3_projects-7F00FF)
 
 | Project | Description | Language | Stars | Updated |
 |:--|:--|:--|:--|:--|
-| **[ask-ira](https://github.com/npoluri1/ask-ira)** · [🌐 demo](https://ask-ira.vercel.app) | _No description yet_ | ![](https://img.shields.io/badge/-Python-3776AB) | ⭐ 1 | 2026-12-07 |
-| **[Momentum.AI](https://github.com/npoluri1/Momentum.AI)** | _No description yet_ | ![](https://img.shields.io/badge/-TypeScript-3178C6) | ⭐ 1 | 2026-12-07 |
+| **[ask-ira](https://github.com/npoluri1/ask-ira)** · [🌐 demo](https://ask-ira.vercel.app) | 📈 Multi-agent investment research & fintech platform: LangGraph agents, MCP market-data servers, hybrid RAG, guardrails and 13 LLM providers | ![](https://img.shields.io/badge/-Python-3776AB) | ⭐ 1 | 2026-12-07 |
 | **[AILearning_Agents](https://github.com/npoluri1/AILearning_Agents)** | _No description yet_ |  | ⭐ 1 | 2026-06-13 |
-| **[AgenticFilmPipeline](https://github.com/npoluri1/AgenticFilmPipeline)** | _No description yet_ | ![](https://img.shields.io/badge/-Python-3776AB) |  | 2026-11-13 |
 | **[MY_BLOG_AI](https://github.com/npoluri1/MY_BLOG_AI)** | Resume website for Naga Siva Poluri - AI Integration Engineer, Data Engineer, Full Stack Developer & Agentic AI Specialist | ![](https://img.shields.io/badge/-Jupyter_Notebook-F37626) |  | 2026-11-05 |
 
 ## 🧠 RAG, Knowledge & Enterprise AI
 
-![](https://img.shields.io/badge/-2_projects-E100FF)
+![](https://img.shields.io/badge/-3_projects-E100FF)
 
 | Project | Description | Language | Stars | Updated |
 |:--|:--|:--|:--|:--|
 | **[EnterpriseMind](https://github.com/npoluri1/EnterpriseMind)** | Enterprise Knowledge Intelligence Platform - Ask anything about your company | ![](https://img.shields.io/badge/-Python-3776AB) | ⭐ 1 | 2026-11-13 |
-| **[enterprise-pdf-qa](https://github.com/npoluri1/enterprise-pdf-qa)** | _No description yet_ | ![](https://img.shields.io/badge/-HTML-E34F26) | ⭐ 1 | 2026-11-05 |
+| **[enterprise-pdf-qa](https://github.com/npoluri1/enterprise-pdf-qa)** | 📄 Enterprise PDF Q&A: upload PDFs, get answers with source citations. Multi-agent RAG on LangGraph, pgvector hybrid search, Celery and React | ![](https://img.shields.io/badge/-HTML-E34F26) | ⭐ 1 | 2026-11-05 |
+| **[AI-Knowledge-Hub-React](https://github.com/npoluri1/AI-Knowledge-Hub-React)** | 📚 AI learning & knowledge hub: books, chapters, AI tools and jobs catalogue with search, built with React, FastAPI and pgvector | ![](https://img.shields.io/badge/-HTML-E34F26) |  | 2026-11-13 |
 
 ## ✨ LLM Apps & Generative AI
 
-![](https://img.shields.io/badge/-5_projects-FF6A00)
+![](https://img.shields.io/badge/-7_projects-FF6A00)
 
 | Project | Description | Language | Stars | Updated |
 |:--|:--|:--|:--|:--|
-| **[prism-meeting-intelligence](https://github.com/npoluri1/prism-meeting-intelligence)** · [🌐 demo](https://prism-meeting-intelligence.vercel.app) | _No description yet_ | ![](https://img.shields.io/badge/-Python-3776AB) | ⭐ 1 | 2026-12-07 |
+| **[prism-meeting-intelligence](https://github.com/npoluri1/prism-meeting-intelligence)** · [🌐 demo](https://prism-meeting-intelligence.vercel.app) | 🎙️ Meeting intelligence: AI summaries, action items, decisions, risks and sentiment for 33 industries (FastAPI, React, GPT-4o-mini, Supabase) | ![](https://img.shields.io/badge/-Python-3776AB) | ⭐ 1 | 2026-12-07 |
+| **[Momentum.AI](https://github.com/npoluri1/Momentum.AI)** | ⚡ AI-powered enterprise workspace: multi-model agents (OpenAI, Claude, Gemini, Ollama), CRM, workflows, realtime and MCP microservices on Next.js 14 | ![](https://img.shields.io/badge/-TypeScript-3178C6) | ⭐ 1 | 2026-12-07 |
 | **[techpulse-enterprise](https://github.com/npoluri1/techpulse-enterprise)** | Enterprise AI Intelligence Platform — 72+ industries, ChromaDB + Gemini + Streamlit | ![](https://img.shields.io/badge/-HTML-E34F26) | ⭐ 1 | 2026-11-13 |
-| **[AISmartDigest](https://github.com/npoluri1/AISmartDigest)** | AISmartDigest | ![](https://img.shields.io/badge/-Python-3776AB) | ⭐ 1 | 2026-11-13 |
+| **[AISmartDigest](https://github.com/npoluri1/AISmartDigest)** | 🎥 AI agent that watches AI shorts on YouTube, Instagram, TikTok and Facebook and extracts the tools, models and news they mention (Ollama / OpenAI) | ![](https://img.shields.io/badge/-Python-3776AB) | ⭐ 1 | 2026-11-13 |
+| **[AgenticFilmPipeline](https://github.com/npoluri1/AgenticFilmPipeline)** | 🎬 Agentic AI film studio: 8 LangGraph agents, GraphRAG screenplay index, voice, storyboards, animatics, evals, MCP gateway and dashboard | ![](https://img.shields.io/badge/-Python-3776AB) |  | 2026-11-13 |
+| **[UniversalAI_Layer](https://github.com/npoluri1/UniversalAI_Layer)** | 🌍 Real-time AI language layer: 9 agents + a supervisor translate any video/audio into any language while keeping voice, emotion and lip sync | ![](https://img.shields.io/badge/-Python-3776AB) |  | 2026-11-05 |
 | **[MY_BLOG_AI-b3599](https://github.com/npoluri1/MY_BLOG_AI-b3599)** | _No description yet_ | ![](https://img.shields.io/badge/-Astro-6E7681) |  | 2026-07-18 |
-| **[ai-content-hub](https://github.com/npoluri1/ai-content-hub)** | _No description yet_ | ![](https://img.shields.io/badge/-Python-3776AB) |  | 2026-06-15 |
 
 ## 📊 Data, ML & MLOps
 
@@ -66,22 +67,26 @@
 
 ## 🌐 Full-Stack & Web Apps
 
-![](https://img.shields.io/badge/-3_projects-3178C6)
+![](https://img.shields.io/badge/-6_projects-3178C6)
 
 | Project | Description | Language | Stars | Updated |
 |:--|:--|:--|:--|:--|
-| **[AI-Knowledge-Hub-React](https://github.com/npoluri1/AI-Knowledge-Hub-React)** | _No description yet_ | ![](https://img.shields.io/badge/-HTML-E34F26) |  | 2026-11-13 |
+| **[SyntraHub](https://github.com/npoluri1/SyntraHub)** | 📖 Daily book chapter summaries delivered to web, mobile and phone notifications (FastAPI, React, mobile app) | ![](https://img.shields.io/badge/-Python-3776AB) | ⭐ 1 | 2026-11-13 |
+| **[BlueprintAI](https://github.com/npoluri1/BlueprintAI)** | 🧩 AI project builder & team workspace: describe an app and AI generates the full project (structure, files, code). Next.js, Prisma, RAG | ![](https://img.shields.io/badge/-TypeScript-3178C6) | ⭐ 1 | 2026-06-13 |
+| **[books-daily-updates](https://github.com/npoluri1/books-daily-updates)** | 📚 Daily book chapter summaries with multi-channel notifications: web, mobile and phone (FastAPI, React) | ![](https://img.shields.io/badge/-Python-3776AB) | ⭐ 1 | 2026-05-14 |
+| **[ai-content-hub](https://github.com/npoluri1/ai-content-hub)** | 🗞️ AI content hub: collects AI/ML news from 12+ sources, classifies it with LangGraph, stores it in ChromaDB and shows it on Streamlit and React dashboards | ![](https://img.shields.io/badge/-Python-3776AB) |  | 2026-06-15 |
 | **[awesome-ascii-apps](https://github.com/npoluri1/awesome-ascii-apps)** · [🌐 demo](https://github.com/johnxie/awesome-ascii-apps#readme) | Curated open-source ASCII UI/UX apps, generators, editors, and frameworks. |  |  | 2026-02-18 |
 | **[my-message-app](https://github.com/npoluri1/my-message-app)** | _No description yet_ |  |  | 2024-01-16 |
 
 ## ☕ Backend, Java & Microservices
 
-![](https://img.shields.io/badge/-4_projects-ED8B00)
+![](https://img.shields.io/badge/-5_projects-ED8B00)
 
 | Project | Description | Language | Stars | Updated |
 |:--|:--|:--|:--|:--|
-| **[springboot-medical-app](https://github.com/npoluri1/springboot-medical-app)** | springboot-medical-app | ![](https://img.shields.io/badge/-Java-ED8B00) | ⭐ 1 | 2026-12-07 |
-| **[internal-transfers-bank-system](https://github.com/npoluri1/internal-transfers-bank-system)** | _No description yet_ | ![](https://img.shields.io/badge/-Go-00ADD8) |  | 2026-01-27 |
+| **[springboot-medical-app](https://github.com/npoluri1/springboot-medical-app)** | 🏥 Medical records system: Spring Boot 3 + Java 21, OAuth 2.0 role-based access, full audit trail, REST API and web UI | ![](https://img.shields.io/badge/-Java-ED8B00) | ⭐ 1 | 2026-12-07 |
+| **[popelry](https://github.com/npoluri1/popelry)** | 🤝 Global expert + services + AI platform: AI understands your problem, finds the right human or service and completes the transaction | ![](https://img.shields.io/badge/-TypeScript-3178C6) |  | 2026-11-05 |
+| **[internal-transfers-bank-system](https://github.com/npoluri1/internal-transfers-bank-system)** | 🏦 High-performance Go microservice for secure internal bank transfers with full audit trail, SQL and Docker | ![](https://img.shields.io/badge/-Go-00ADD8) |  | 2026-01-27 |
 | **[spring-_techie_jenkins](https://github.com/npoluri1/spring-_techie_jenkins)** | spring_techie_jenkins.git |  |  | 2021-08-08 |
 | **[spring-jenkins](https://github.com/npoluri1/spring-jenkins)** | for jenkins testing purpose | ![](https://img.shields.io/badge/-Java-ED8B00) |  | 2021-08-08 |
 
@@ -96,15 +101,10 @@
 
 ## 🧩 Other Projects
 
-![](https://img.shields.io/badge/-6_projects-9AA0B8)
+![](https://img.shields.io/badge/-1_projects-9AA0B8)
 
 | Project | Description | Language | Stars | Updated |
 |:--|:--|:--|:--|:--|
-| **[SyntraHub](https://github.com/npoluri1/SyntraHub)** | _No description yet_ | ![](https://img.shields.io/badge/-Python-3776AB) | ⭐ 1 | 2026-11-13 |
-| **[BlueprintAI](https://github.com/npoluri1/BlueprintAI)** | _No description yet_ | ![](https://img.shields.io/badge/-TypeScript-3178C6) | ⭐ 1 | 2026-06-13 |
-| **[books-daily-updates](https://github.com/npoluri1/books-daily-updates)** | _No description yet_ | ![](https://img.shields.io/badge/-Python-3776AB) | ⭐ 1 | 2026-05-14 |
-| **[UniversalAI_Layer](https://github.com/npoluri1/UniversalAI_Layer)** | _No description yet_ | ![](https://img.shields.io/badge/-Python-3776AB) |  | 2026-11-05 |
-| **[popelry](https://github.com/npoluri1/popelry)** | _No description yet_ | ![](https://img.shields.io/badge/-TypeScript-3178C6) |  | 2026-11-05 |
 | **[MyProfile](https://github.com/npoluri1/MyProfile)** | _No description yet_ | ![](https://img.shields.io/badge/-Java-ED8B00) |  | 2024-02-29 |
 
 ## 🍴 Forked & Studied
