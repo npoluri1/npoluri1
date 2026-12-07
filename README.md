@@ -231,7 +231,9 @@ class NagaSivaPoluri:
 <!-- PROJECTS:START -->
 <div align="center">
 
-<a href="https://github.com/npoluri1/npoluri1/blob/main/PROJECTS.md"><img src="https://img.shields.io/badge/📦_Browse_all_projects-Full_catalogue-7F00FF?style=for-the-badge"/></a>
+<a href="https://github.com/npoluri1/npoluri1/blob/main/PROJECTS.md"><img src="https://img.shields.io/badge/📦_Browse_all_28_projects-Full_catalogue-7F00FF?style=for-the-badge"/></a>
+
+![](https://img.shields.io/badge/-Agentic_AI_%26_Multi--Agent_Systems_5-7F00FF) ![](https://img.shields.io/badge/-RAG%2C_Knowledge_%26_Enterprise_AI_2-E100FF) ![](https://img.shields.io/badge/-LLM_Apps_%26_Generative_AI_5-FF6A00) ![](https://img.shields.io/badge/-Data%2C_ML_%26_MLOps_1-00A67E) ![](https://img.shields.io/badge/-Full--Stack_%26_Web_Apps_3-3178C6) ![](https://img.shields.io/badge/-Backend%2C_Java_%26_Microservices_4-ED8B00) ![](https://img.shields.io/badge/-Learning%2C_Lists_%26_Experiments_2-FFD200) ![](https://img.shields.io/badge/-Other_Projects_6-9AA0B8)
 
 </div>
 <!-- PROJECTS:END -->
