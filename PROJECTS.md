@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,35:E100FF,70:FF6A00,100:FFD200&height=180&section=header&text=Project%20Catalogue&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
-![](https://img.shields.io/badge/-Own_projects_28-7F00FF) ![](https://img.shields.io/badge/-Total_stars_12-FFD200) ![](https://img.shields.io/badge/-Forks_16-FF6A00) ![](https://img.shields.io/badge/-Updated_07_Dec_2026-00A67E)
+![](https://img.shields.io/badge/-Own_projects_29-7F00FF) ![](https://img.shields.io/badge/-Total_stars_12-FFD200) ![](https://img.shields.io/badge/-Forks_16-FF6A00) ![](https://img.shields.io/badge/-Updated_08_Dec_2026-00A67E)
 
 **⭐ Star anything useful. It really helps! ⭐**
 
@@ -12,7 +12,7 @@
 
 - [🤖 Agentic AI & Multi-Agent Systems (3)](#-agentic-ai--multi-agent-systems)
 - [🧠 RAG, Knowledge & Enterprise AI (3)](#-rag-knowledge--enterprise-ai)
-- [✨ LLM Apps & Generative AI (7)](#-llm-apps--generative-ai)
+- [✨ LLM Apps & Generative AI (8)](#-llm-apps--generative-ai)
 - [📊 Data, ML & MLOps (1)](#-data-ml--mlops)
 - [🌐 Full-Stack & Web Apps (6)](#-full-stack--web-apps)
 - [☕ Backend, Java & Microservices (5)](#-backend-java--microservices)
@@ -20,7 +20,7 @@
 - [🧩 Other Projects (1)](#-other-projects)
 - [🍴 Forked & Studied (16)](#-forked--studied)
 
-**Languages:** ![](https://img.shields.io/badge/-Python_9-3776AB) ![](https://img.shields.io/badge/-TypeScript_3-3178C6) ![](https://img.shields.io/badge/-Java_3-ED8B00) ![](https://img.shields.io/badge/-HTML_3-E34F26) ![](https://img.shields.io/badge/-Jupyter_Notebook_2-F37626) ![](https://img.shields.io/badge/-Go_1-00ADD8) ![](https://img.shields.io/badge/-Astro_1-6E7681)
+**Languages:** ![](https://img.shields.io/badge/-Python_10-3776AB) ![](https://img.shields.io/badge/-TypeScript_3-3178C6) ![](https://img.shields.io/badge/-Java_3-ED8B00) ![](https://img.shields.io/badge/-HTML_3-E34F26) ![](https://img.shields.io/badge/-Jupyter_Notebook_2-F37626) ![](https://img.shields.io/badge/-Go_1-00ADD8) ![](https://img.shields.io/badge/-Astro_1-6E7681)
 
 
 ## 🤖 Agentic AI & Multi-Agent Systems
@@ -45,7 +45,7 @@
 
 ## ✨ LLM Apps & Generative AI
 
-![](https://img.shields.io/badge/-7_projects-FF6A00)
+![](https://img.shields.io/badge/-8_projects-FF6A00)
 
 | Project | Description | Language | Stars | Updated |
 |:--|:--|:--|:--|:--|
@@ -53,6 +53,7 @@
 | **[Momentum.AI](https://github.com/npoluri1/Momentum.AI)** | ⚡ AI-powered enterprise workspace: multi-model agents (OpenAI, Claude, Gemini, Ollama), CRM, workflows, realtime and MCP microservices on Next.js 14 | ![](https://img.shields.io/badge/-TypeScript-3178C6) | ⭐ 1 | 2026-12-07 |
 | **[techpulse-enterprise](https://github.com/npoluri1/techpulse-enterprise)** | Enterprise AI Intelligence Platform — 72+ industries, ChromaDB + Gemini + Streamlit | ![](https://img.shields.io/badge/-HTML-E34F26) | ⭐ 1 | 2026-11-13 |
 | **[AISmartDigest](https://github.com/npoluri1/AISmartDigest)** | 🎥 AI agent that watches AI shorts on YouTube, Instagram, TikTok and Facebook and extracts the tools, models and news they mention (Ollama / OpenAI) | ![](https://img.shields.io/badge/-Python-3776AB) | ⭐ 1 | 2026-11-13 |
+| **[New_Ideas_set_project](https://github.com/npoluri1/New_Ideas_set_project)** | New_Ideas_set_project (from D:\WorkSpace\Claude_Code) | ![](https://img.shields.io/badge/-Python-3776AB) |  | 2026-11-14 |
 | **[AgenticFilmPipeline](https://github.com/npoluri1/AgenticFilmPipeline)** | 🎬 Agentic AI film studio: 8 LangGraph agents, GraphRAG screenplay index, voice, storyboards, animatics, evals, MCP gateway and dashboard | ![](https://img.shields.io/badge/-Python-3776AB) |  | 2026-11-13 |
 | **[UniversalAI_Layer](https://github.com/npoluri1/UniversalAI_Layer)** | 🌍 Real-time AI language layer: 9 agents + a supervisor translate any video/audio into any language while keeping voice, emotion and lip sync | ![](https://img.shields.io/badge/-Python-3776AB) |  | 2026-11-05 |
 | **[MY_BLOG_AI-b3599](https://github.com/npoluri1/MY_BLOG_AI-b3599)** | _No description yet_ | ![](https://img.shields.io/badge/-Astro-6E7681) |  | 2026-07-18 |
