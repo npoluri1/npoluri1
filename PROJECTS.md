@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,35:E100FF,70:FF6A00,100:FFD200&height=180&section=header&text=Project%20Catalogue&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
-![](https://img.shields.io/badge/-Own_projects_29-7F00FF) ![](https://img.shields.io/badge/-Total_stars_12-FFD200) ![](https://img.shields.io/badge/-Forks_16-FF6A00) ![](https://img.shields.io/badge/-Updated_17_Dec_2026-00A67E)
+![](https://img.shields.io/badge/-Own_projects_29-7F00FF) ![](https://img.shields.io/badge/-Total_stars_13-FFD200) ![](https://img.shields.io/badge/-Forks_16-FF6A00) ![](https://img.shields.io/badge/-Updated_18_Dec_2026-00A67E)
 
 **⭐ Star anything useful. It really helps! ⭐**
 
@@ -72,9 +72,9 @@
 
 | Project | Description | Language | Stars | Updated |
 |:--|:--|:--|:--|:--|
+| **[books-daily-updates](https://github.com/npoluri1/books-daily-updates)** | 📚 Daily book chapter summaries with multi-channel notifications: web, mobile and phone (FastAPI, React) | ![](https://img.shields.io/badge/-Python-3776AB) | ⭐ 2 | 2026-05-14 |
 | **[SyntraHub](https://github.com/npoluri1/SyntraHub)** | 📖 Daily book chapter summaries delivered to web, mobile and phone notifications (FastAPI, React, mobile app) | ![](https://img.shields.io/badge/-Python-3776AB) | ⭐ 1 | 2026-11-13 |
 | **[BlueprintAI](https://github.com/npoluri1/BlueprintAI)** | 🧩 AI project builder & team workspace: describe an app and AI generates the full project (structure, files, code). Next.js, Prisma, RAG | ![](https://img.shields.io/badge/-TypeScript-3178C6) | ⭐ 1 | 2026-06-13 |
-| **[books-daily-updates](https://github.com/npoluri1/books-daily-updates)** | 📚 Daily book chapter summaries with multi-channel notifications: web, mobile and phone (FastAPI, React) | ![](https://img.shields.io/badge/-Python-3776AB) | ⭐ 1 | 2026-05-14 |
 | **[ai-content-hub](https://github.com/npoluri1/ai-content-hub)** | 🗞️ AI content hub: collects AI/ML news from 12+ sources, classifies it with LangGraph, stores it in ChromaDB and shows it on Streamlit and React dashboards | ![](https://img.shields.io/badge/-Python-3776AB) |  | 2026-06-15 |
 | **[awesome-ascii-apps](https://github.com/npoluri1/awesome-ascii-apps)** · [🌐 demo](https://github.com/johnxie/awesome-ascii-apps#readme) | Curated open-source ASCII UI/UX apps, generators, editors, and frameworks. |  |  | 2026-02-18 |
 | **[my-message-app](https://github.com/npoluri1/my-message-app)** | _No description yet_ |  |  | 2024-01-16 |
